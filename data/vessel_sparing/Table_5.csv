@@ -1,0 +1,6 @@
+Component,Specification from this analysis,What would falsify it
+Target term,Surface contact centred on 12–13; contributes weakly and is used only to break ties between candidates that pass the gate,A binder with 12–13 contact that still binds vascular Aβ40 in tissue
+Decoy gate,"No contact with 35, 36 or 37 on any of the five vascular structures; a single contact rejects the candidate","A 35–37-binding binder that discriminates plaque from vessel, which would mean the separation is not caused by exposure"
+Paratope size,"Small enough that the footprint stays inside the 12–13 region plus linkers, i.e. a domain or peptide rather than an IgG","A full IgG that achieves the same discrimination, which would show the footprint is not the limiting factor"
+Validation set,"Binding to parenchymal and vascular Aβ extracted from the same human brain, measured in equilibrium",Equal affinity on the two fractions for every candidate that passes the gate
+Excluded positions,"21, 22 and 23 are not used as design handles because the vascular structures carrying them are familial mutants",A wild-type vascular structure in which 21–23 behaves as in the mutant folds

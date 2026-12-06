@@ -1,0 +1,11 @@
+PDB,Fold / description,Compartment,Origin,Resolution (Å),Resolved,Chains,Role
+7Q4B,Aβ42 type I,Parenchymal,Sporadic AD,2.50,9–42,10,Plaque set
+7Q4M,Aβ42 type II,Parenchymal,Familial AD,2.80,12–42,10,Plaque set
+8EZD,Aβ42 type A (non-S),Parenchymal,Brain-seeded,2.83,12–42,8,Plaque set
+8EZE,Aβ42 type B (non-S),Parenchymal,Brain-seeded,2.76,1–42,8,Plaque set
+8QN6,Aβ40 type 2,Cerebrovascular,Leptomeningeal CAA,2.40,1–38,20,Vessel set
+9WTW,Aβ40 Flemish (A21G),Cerebrovascular,Familial CAA,1.98,1–40,10,Vessel set
+8FF2,Aβ40,Cerebrovascular,CAA patient,2.87,1–38,10,Vessel set
+8FF3,Aβ40 Dutch-type (D23N),Cerebrovascular,Familial CAA,3.09,15–39,6,Vessel set
+8BG0,Aβ40 Arctic (E22G),Cerebrovascular,Vascular tropism,1.99,11–40,12,Vessel set
+8QN7,Aβ40 type 1,Cerebrovascular,Leptomeningeal CAA,2.70,1–38,1,Excluded (single chain)
