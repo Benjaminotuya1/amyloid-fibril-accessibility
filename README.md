@@ -84,6 +84,31 @@ an N-terminal target.
 
 ---
 
+## Sensitivity analyses
+
+Both papers depend on three numbers that a Shrake–Rupley calculation leaves to the user: how many
+chains are kept as occluders, the probe radius, and the density of the sampling sphere. Each was
+varied independently, with everything else held fixed, and the whole comparison recomputed from the
+deposited coordinates.
+
+| Path | What it is |
+|------|------------|
+| `data/sensitivity/vessel_sparing_slab_probe_sphere.csv` | per-residue accessibility for nine structures under six settings: 3/5/7 layers, probe 1.2/1.4/1.6 Å, 128/240 points |
+| `data/sensitivity/vessel_sparing_settings_summary.csv` | the six settings summarised (mean Δ, CI, 9–13 window, M35, with 8QN7 restored) |
+| `data/sensitivity/boundary_probe_radius.csv` | per-chain, per-residue accessibility for six structures at probe 1.2/1.4/1.6 Å |
+| `data/sensitivity/boundary_probe_summary.json` | median, mean, CI and per-structure decomposition at each probe radius |
+| `code/sensitivity/sens_008.py` | parameter sweep for the vessel-sparing comparison |
+| `code/sensitivity/sens_008_metrics.py` | headline statistics for each of the six settings |
+| `code/sensitivity/probe_boundary.py` | probe-radius sweep for the boundary paper |
+| `code/sensitivity/probe_boundary_metrics.py` | two-class split and paired statistics at each radius |
+
+What survives. In the vessel-sparing paper the 40-position mean stays within ±0.02 of zero in every
+setting and its sign is not stable, while the 9–13 window remains positive (+0.135 to +0.173) and the
+M35 difference remains negative (−0.199 to −0.220); restoring the excluded entry 8QN7 inverts the mean
+in all six settings. In the boundary paper the median paired difference is 34.4 points at probe 1.2 Å,
+34.9 at 1.4 Å and 35.3 at 1.6 Å, and all 57 chains fall in the same class at all three radii. The
+32-point-wide empty interval between the classes is therefore not a property of the settings.
+
 ## Data provenance
 
 All coordinates are public depositions in the Protein Data Bank. Boundary paper: 2M4J, 6SHS, 7Q4B,
